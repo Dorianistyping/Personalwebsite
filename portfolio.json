@@ -1,0 +1,276 @@
+{
+    "files": [
+        {
+            "path": "images/graphics/01.jpg",
+            "filename": "01.jpg",
+            "name": "01",
+            "folder": "graphics",
+            "type": "image",
+            "extension": "jpg"
+        },
+        {
+            "path": "images/graphics/02.png",
+            "filename": "02.png",
+            "name": "02",
+            "folder": "graphics",
+            "type": "image",
+            "extension": "png"
+        },
+        {
+            "path": "images/graphics/03.png",
+            "filename": "03.png",
+            "name": "03",
+            "folder": "graphics",
+            "type": "image",
+            "extension": "png"
+        },
+        {
+            "path": "images/graphics/04.png",
+            "filename": "04.png",
+            "name": "04",
+            "folder": "graphics",
+            "type": "image",
+            "extension": "png"
+        },
+        {
+            "path": "images/graphics/05.jpg",
+            "filename": "05.jpg",
+            "name": "05",
+            "folder": "graphics",
+            "type": "image",
+            "extension": "jpg"
+        },
+        {
+            "path": "images/graphics/06.jpg",
+            "filename": "06.jpg",
+            "name": "06",
+            "folder": "graphics",
+            "type": "image",
+            "extension": "jpg"
+        },
+        {
+            "path": "images/graphics/07.png",
+            "filename": "07.png",
+            "name": "07",
+            "folder": "graphics",
+            "type": "image",
+            "extension": "png"
+        },
+        {
+            "path": "images/graphics/08.png",
+            "filename": "08.png",
+            "name": "08",
+            "folder": "graphics",
+            "type": "image",
+            "extension": "png"
+        },
+        {
+            "path": "images/graphics/09.png",
+            "filename": "09.png",
+            "name": "09",
+            "folder": "graphics",
+            "type": "image",
+            "extension": "png"
+        },
+        {
+            "path": "images/graphics/10.png",
+            "filename": "10.png",
+            "name": "10",
+            "folder": "graphics",
+            "type": "image",
+            "extension": "png"
+        },
+        {
+            "path": "images/photography/01.jpg",
+            "filename": "01.jpg",
+            "name": "01",
+            "folder": "photography",
+            "type": "image",
+            "extension": "jpg"
+        },
+        {
+            "path": "images/photography/02.JPG",
+            "filename": "02.JPG",
+            "name": "02",
+            "folder": "photography",
+            "type": "image",
+            "extension": "jpg"
+        },
+        {
+            "path": "images/photography/03.JPG",
+            "filename": "03.JPG",
+            "name": "03",
+            "folder": "photography",
+            "type": "image",
+            "extension": "jpg"
+        },
+        {
+            "path": "images/photography/04.JPG",
+            "filename": "04.JPG",
+            "name": "04",
+            "folder": "photography",
+            "type": "image",
+            "extension": "jpg"
+        },
+        {
+            "path": "images/photography/05.JPG",
+            "filename": "05.JPG",
+            "name": "05",
+            "folder": "photography",
+            "type": "image",
+            "extension": "jpg"
+        },
+        {
+            "path": "images/photography/06.JPG",
+            "filename": "06.JPG",
+            "name": "06",
+            "folder": "photography",
+            "type": "image",
+            "extension": "jpg"
+        },
+        {
+            "path": "images/photography/07.JPG",
+            "filename": "07.JPG",
+            "name": "07",
+            "folder": "photography",
+            "type": "image",
+            "extension": "jpg"
+        },
+        {
+            "path": "images/photography/08.JPG",
+            "filename": "08.JPG",
+            "name": "08",
+            "folder": "photography",
+            "type": "image",
+            "extension": "jpg"
+        },
+        {
+            "path": "images/photography/09.JPG",
+            "filename": "09.JPG",
+            "name": "09",
+            "folder": "photography",
+            "type": "image",
+            "extension": "jpg"
+        },
+        {
+            "path": "images/photography/10.JPG",
+            "filename": "10.JPG",
+            "name": "10",
+            "folder": "photography",
+            "type": "image",
+            "extension": "jpg"
+        },
+        {
+            "path": "images/photography/11.JPG",
+            "filename": "11.JPG",
+            "name": "11",
+            "folder": "photography",
+            "type": "image",
+            "extension": "jpg"
+        },
+        {
+            "path": "images/photography/12.JPG",
+            "filename": "12.JPG",
+            "name": "12",
+            "folder": "photography",
+            "type": "image",
+            "extension": "jpg"
+        },
+        {
+            "path": "images/photography/13.JPG",
+            "filename": "13.JPG",
+            "name": "13",
+            "folder": "photography",
+            "type": "image",
+            "extension": "jpg"
+        },
+        {
+            "path": "images/photography/14.JPG",
+            "filename": "14.JPG",
+            "name": "14",
+            "folder": "photography",
+            "type": "image",
+            "extension": "jpg"
+        },
+        {
+            "path": "images/photography/15.JPG",
+            "filename": "15.JPG",
+            "name": "15",
+            "folder": "photography",
+            "type": "image",
+            "extension": "jpg"
+        },
+        {
+            "path": "images/photography/16.JPG",
+            "filename": "16.JPG",
+            "name": "16",
+            "folder": "photography",
+            "type": "image",
+            "extension": "jpg"
+        },
+        {
+            "path": "images/photography/17.JPG",
+            "filename": "17.JPG",
+            "name": "17",
+            "folder": "photography",
+            "type": "image",
+            "extension": "jpg"
+        },
+        {
+            "path": "images/photography/18.JPG",
+            "filename": "18.JPG",
+            "name": "18",
+            "folder": "photography",
+            "type": "image",
+            "extension": "jpg"
+        },
+        {
+            "path": "images/print/01.png",
+            "filename": "01.png",
+            "name": "01",
+            "folder": "print",
+            "type": "image",
+            "extension": "png"
+        },
+        {
+            "path": "images/print/02.png",
+            "filename": "02.png",
+            "name": "02",
+            "folder": "print",
+            "type": "image",
+            "extension": "png"
+        },
+        {
+            "path": "images/print/03.png",
+            "filename": "03.png",
+            "name": "03",
+            "folder": "print",
+            "type": "image",
+            "extension": "png"
+        },
+        {
+            "path": "images/print/04.png",
+            "filename": "04.png",
+            "name": "04",
+            "folder": "print",
+            "type": "image",
+            "extension": "png"
+        },
+        {
+            "path": "images/video/01.mp4",
+            "filename": "01.mp4",
+            "name": "01",
+            "folder": "video",
+            "type": "video",
+            "extension": "mp4"
+        },
+        {
+            "path": "images/video/02.mp4",
+            "filename": "02.mp4",
+            "name": "02",
+            "folder": "video",
+            "type": "video",
+            "extension": "mp4"
+        }
+    ]
+}

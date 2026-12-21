@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A portfolio of graphics, photography, video, print, and volunteer work.">
+    <title>Dorian's Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="viewer.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <a class="site-title" href="#">Dorian's Portfolio</a>
+        <span class="site-description">Selected works</span>
+    </header>
+
+    <main>
+        <section class="intro">
+            <p class="eyebrow">2026</p>
+            <h1>Selected Work</h1>
+            <p class="intro-text">
+                My best/most recent work!
+            </p>
+        </section>
+
+        <section class="portfolio-section" id="work">
+            <p class="section-label">01 — WORK</p>
+
+            <details class="folder" open>
+                <summary>
+                    <span class="folder-name">Graphics</span>
+                    <span class="folder-meta">01 / DIGITAL</span>
+                    <span class="folder-indicator" aria-hidden="true"></span>
+                </summary>
+                <div class="folder-content">
+                    <div class="embed-grid" data-gallery data-folder="graphics"></div>
+                </div>
+            </details>
+
+            <details class="folder">
+                <summary>
+                    <span class="folder-name">Photography</span>
+                    <span class="folder-meta">02 / PHOTOGRAPHY</span>
+                    <span class="folder-indicator" aria-hidden="true"></span>
+                </summary>
+                <div class="folder-content">
+                    <div class="embed-grid" data-gallery data-folder="photography"></div>
+                </div>
+            </details>
+
+            <details class="folder">
+                <summary>
+                    <span class="folder-name">Video</span>
+                    <span class="folder-meta">03 / MOTION</span>
+                    <span class="folder-indicator" aria-hidden="true"></span>
+                </summary>
+                <div class="folder-content">
+                    <div class="embed-grid" data-gallery data-folder="video"></div>
+                </div>
+            </details>
+
+            <details class="folder">
+                <summary>
+                    <span class="folder-name">Print</span>
+                    <span class="folder-meta">04 / PRINT</span>
+                    <span class="folder-indicator" aria-hidden="true"></span>
+                </summary>
+                <div class="folder-content">
+                    <div class="embed-grid" data-gallery data-folder="print"></div>
+                </div>
+            </details>
+
+        <section class="about-section" id="about">
+            <p class="section-label">02 — ABOUT</p>
+            <details class="folder">
+                <summary>
+                    <span class="folder-name">About</span>
+                    <span class="folder-meta">INFORMATION</span>
+                    <span class="folder-indicator" aria-hidden="true"></span>
+                </summary>
+                <div class="folder-content about-content">
+                    <p>
+                    </p>
+                    <p>
+                        <a href="ezp5376@psu.edu">Contact</a>
+                    </p>
+                </div>
+            </details>
+        </section>
+    </main>
+
+    <footer>
+        <span></span>
+        <span></span>
+    </footer>
+
+    <!-- Image and video viewer -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+        <button class="lightbox-close" type="button" aria-label="Close viewer">×</button>
+        <button class="lightbox-prev" type="button" aria-label="Previous item">←</button>
+
+        <div class="lightbox-content">
+            <img id="lightbox-image" alt="">
+            <video id="lightbox-video" controls playsinline preload="metadata"></video>
+        </div>
+
+        <p id="lightbox-caption"></p>
+
+        <button class="lightbox-next" type="button" aria-label="Next item">→</button>
+    </div>
+</body>
+</html>
